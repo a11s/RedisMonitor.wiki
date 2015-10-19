@@ -1,0 +1,7 @@
+RedisPerformanceCounter.config 
+
+<setting name="IPPort" serializeAs="String"> 
+     <value>10.1.1.234:6379</value> 
+</setting> 
+
+不建议修改其他字段。
